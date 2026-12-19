@@ -1,4 +1,4 @@
-# trtt-erp-crm-business-platform
+# TRTT ERP & CRM Business Platform
 
 **TRTT Voyage · Original Project Workspace**
 
